@@ -1,0 +1,8 @@
+{
+  "name": "Real-time Autotune with Hand Tracking",
+  "description": "A web application that uses a webcam to track hand gestures and control a real-time autotune effect on microphone input. A closed fist activates the effect, and an open hand deactivates it.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
